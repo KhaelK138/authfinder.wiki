@@ -20,7 +20,7 @@ Multi-threading is implemented at the target level, not the credential level. Wi
   - Attempting to thread per-host execution would result in commands being potentially run more than once
 - Credential files are tested serially per host
 
-## Execution Methods Deep Dive
+## Execution Methods
 
 ### WinRM (Ports 5985/5986)
 
