@@ -1,4 +1,4 @@
-# exec-across-windows Wiki
+# Le Wiki
 
 ## Architecture & Design
 
